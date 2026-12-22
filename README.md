@@ -1,4 +1,4 @@
-<img src="./banner-soft.svg" width="100%" alt="Hi, I'm Sree! biology + data → healthcare analytics">
+<img src="./banner-aura.svg" width="100%" alt="Hi, I'm Sree! biology + data → healthcare analytics">
 
 ## 🌸 About me
 
