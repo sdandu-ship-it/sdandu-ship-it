@@ -1,12 +1,12 @@
 <img src="./header.svg" width="100%" alt="Hi, I'm Sree! biology + data → healthcare analytics">
 
-## 🔮 About me
+## 🌸 About me
 
 🎓 Master's in Business Analytics @ Boston University <br>
 🧬 B.S. in Biological Sciences from University of Rhode Island <br>
 🩺 Building analytics skills to use in healthcare
 
-## 📂 Recent projects
+## <img src="./folder.svg" width="26" align="absmiddle" alt=""> Recent projects
 
 <p align="center">
   <a href="https://github.com/sdandu-ship-it/boston-marathon-slowdown-prediction"><img src="./card-marathon.svg" width="32%" alt="Boston Marathon: 6.55 minutes average error predicting finish times from the halfway point"></a>
