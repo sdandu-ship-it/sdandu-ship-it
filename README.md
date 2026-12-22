@@ -17,11 +17,11 @@
 ## 🪻 Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Python-F3E3EC?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-F3E3EC?style=for-the-badge" alt="SQL">
-  <img src="https://img.shields.io/badge/BigQuery-F3E3EC?style=for-the-badge" alt="BigQuery">
-  <img src="https://img.shields.io/badge/PostgreSQL-F3E3EC?style=for-the-badge" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/n8n-F3E3EC?style=for-the-badge" alt="n8n">
+  <img src="https://img.shields.io/badge/Python-FDF9FB?style=for-the-badge" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-FDF9FB?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/BigQuery-FDF9FB?style=for-the-badge" alt="BigQuery">
+  <img src="https://img.shields.io/badge/PostgreSQL-FDF9FB?style=for-the-badge" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/n8n-FDF9FB?style=for-the-badge" alt="n8n">
 </p>
 
 <!-- TO SHOW THIS SECTION: fill in both links, then delete this line and the last line of the file.
