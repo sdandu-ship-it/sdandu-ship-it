@@ -14,7 +14,19 @@
   <a href="https://github.com/sdandu-ship-it/medicare-fraud-oig-billing-analysis"><img src="./card-medicare.svg" width="32%" alt="Medicare Fraud: 35.5% of Medicare payments went to the top 1% of providers"></a>
 </p>
 
-## 🪻 Tools
+## 🪻 Skills & tools
+
+**Skills**
+
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-C4B8FF?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Predictive%20Modeling-E0C0F0?style=for-the-badge" alt="Predictive Modeling">
+  <img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-F9BFD6?style=for-the-badge" alt="Exploratory Data Analysis">
+  <img src="https://img.shields.io/badge/Data%20Visualization-FBB4C0?style=for-the-badge" alt="Data Visualization">
+  <img src="https://img.shields.io/badge/AI%20Evaluation-FFCDA8?style=for-the-badge" alt="AI Evaluation">
+</p>
+
+**Tools**
 
 <p>
   <img src="https://img.shields.io/badge/Python-C4B8FF?style=for-the-badge" alt="Python">
