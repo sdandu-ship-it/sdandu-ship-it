@@ -36,8 +36,6 @@
   <img src="https://img.shields.io/badge/n8n-FFCDA8?style=for-the-badge" alt="n8n">
 </p>
 
-<!-- TO SHOW THIS SECTION: fill in both links, then delete this line and the last line of the file.
 ## 💌 Say hi
 
-[LinkedIn](YOUR_LINKEDIN_LINK) · [Email](mailto:YOUR_EMAIL)
--->
+[LinkedIn](https://www.linkedin.com/in/sreedandu)
